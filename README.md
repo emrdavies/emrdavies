@@ -15,5 +15,5 @@ Weitz Group (6/2025 - 1/2026)
 
 NIEHS Predictive Toxicology Branch (9/2026 - present)
 ```
-[Science Writing](https://emrdavies.journoportfolio.com/)\n
+[Science Writing](https://emrdavies.journoportfolio.com/) | 
 [LinkedIn](https://www.linkedin.com/in/emrdavies/)
